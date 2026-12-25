@@ -1,0 +1,39 @@
+Copyright (c) 2026 KITESTUDIOS LLC. All rights reserved.
+
+The GARU desktop app, its installers and the files in this repository belong
+to KITESTUDIOS LLC. This is not open source software.
+
+No permission is given to use, copy, modify, merge, publish, distribute,
+sublicense, sell or make other works from any part of it, except as written
+below or with written permission from KITESTUDIOS LLC. Being able to see or
+download these files does not give you a license to them.
+
+To ask for permission, write to support@garu.studio.
+
+Using the GARU app
+
+You may install and run the official GARU releases on your own computers to
+make collections, for personal or commercial projects, under the GARU Terms of
+Use (https://garu.studio/terms). You may not resell, repackage or redistribute
+the app.
+
+What you make with GARU is yours
+
+You own the artwork, traits, metadata and collections you make with GARU.
+KITESTUDIOS LLC claims no rights to them, and nothing in this file limits what
+you do with them.
+
+Third-party material
+
+GARU is built with open source packages by others (such as Tauri and React).
+Those parts stay under their own licenses and belong to their own authors.
+This file does not change those licenses or claim their work.
+
+If this repository is public, GitHub's own terms let other GitHub users view
+it and fork it on GitHub. Nothing beyond that is allowed.
+
+No warranty
+
+It is provided "as is", without warranty of any kind, express or implied. As
+far as the law allows, KITESTUDIOS LLC is not liable for any claim, damages or
+other liability arising from it or its use.
